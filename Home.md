@@ -19,7 +19,7 @@
 This is documentation which means to explain how to request a template content of messages which want to be broadcast with WA Business Official Channel.
 
 ### Endpoint API
-http://203.166.197.162/ApiSendWhatsapp/template_request.php
+https://www.whatsappkita.com/ApiSendWhatsapp/template_request.php
 
 ### Input Parameter
 | Parameter | Type | Require | Description |
@@ -28,9 +28,16 @@ http://203.166.197.162/ApiSendWhatsapp/template_request.php
 | pwd | string | Yes | Username used to access API
 | template_title | string | Yes | Template title which will be registered to Whatsapp Business, use _ (underscore) to separate the template name
 | template_content | string | Yes | The content from the template, if there are any dynamic values from the content, use [value_number]
+| imageUrl| string | No| The URL from image
+| button1Name| string | No| the name of action button 1
+| button2Name| string | No| the name of action button 2
+| button3Name| string | No| the name of action button 3
+| button1Data| string | No| the data of action button 1 (URL or phone number, if the parameter is dynamic, please fill with dynamic)
+| button2Data| string | No| the data of action button 2 (URL or phone number, if the parameter is dynamic, please fill with dynamic)
+| button3Data| string | No| the data of action button 3 (URL or phone number, if the parameter is dynamic, please fill with dynamic)
 
 ### Request API e.g
-http://203.166.197.162/ApiSendWhatsapp/template_request.php?uid=reksan&pwd=xxx&template_title=transaksi_belanja_user&template_content=Hai+[1],+terimakasih+telah+berbelanja+di+[2]+sebesar+[3].+Cek+akunmu+untuk+mendapatkan+kesempatan+voucher+[4].+Terimakasih
+https://www.whatsappkita.com/ApiSendWhatsapp/template_request.php?uid=reksan&pwd=xxx&template_title=transaksi_belanja_user&template_content=Hai+[1],+terimakasih+telah+berbelanja+di+[2]+sebesar+[3].+Cek+akunmu+untuk+mendapatkan+kesempatan+voucher+[4].+Terimakasih&button1Name=Call+Us&button1Data=62821xxxx&button2Name=Pay+Bill&button2Data=dynamic&imageUrl=https://www.fifgroup.co.id/uploads/images/fifgroup.jpg
 
 ### Success Response
 _&lt;?xml version='1.0' encoding='UTF-8'?&gt;
@@ -43,7 +50,7 @@ _&lt;?xml version='1.0' encoding='UTF-8'?&gt;
 ## Check Status Template
 
 ### Endpoint API
-http://203.166.197.162/ApiSendWhatsapp/check_template.php
+https://www.whatsappkita.com/ApiSendWhatsapp/check_template.php
 
 ### Input Parameter
 | Parameter | Type | Require | Description |
@@ -53,7 +60,7 @@ http://203.166.197.162/ApiSendWhatsapp/check_template.php
 | template_title | string | Yes | Template title which will be registered to Whatsapp Business, use _ (underscore) to separate the template name
 
 ### Request API e.g
-http://203.166.197.162/ApiSendWhatsapp/check_template.php?uid=reksan&pwd=xxx&template_title=transaksi_belanja_user
+https://www.whatsappkita.com/ApiSendWhatsapp/check_template.php?uid=reksan&pwd=xxx&template_title=transaksi_belanja_user
 
 ### Success Response
 _&lt;?xml version='1.0' encoding='UTF-8'?&gt;
