@@ -67,6 +67,13 @@ _&lt;?xml version='1.0' encoding='UTF-8'?&gt;
 &lt;PUSH&gt;
 	&lt;STATUS&gt;0&lt;/STATUS&gt;
 	&lt;TEMPLATEID&gt;TEMPLATE_TITLE&lt;/TEMPLATEID&gt;
+	&lt;MSG&gt;WAITING&lt;/MSG&gt;
+&lt;/PUSH&gt;_
+
+_&lt;?xml version='1.0' encoding='UTF-8'?&gt;
+&lt;PUSH&gt;
+	&lt;STATUS&gt;0&lt;/STATUS&gt;
+	&lt;TEMPLATEID&gt;TEMPLATE_TITLE&lt;/TEMPLATEID&gt;
 	&lt;MSG&gt;APPROVED&lt;/MSG&gt;
 &lt;/PUSH&gt;_
 
