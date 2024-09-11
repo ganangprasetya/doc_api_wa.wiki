@@ -57,12 +57,14 @@ https://pesanwa.net/ApiSendWhatsapp/template_request.php?uid=reksan&pwd=xxx&temp
 [https://pesanwa.net/ApiSendWhatsapp/template_request.php?uid=admin&pwd=internet123&template_title=transaksi_belanja_user&template_content=Hai [1] mantap sekali gas [2]&carousel1Body=Rare lemons for unique cocktails. Use code 12345 off all produce.&carousel1Image=https://fifgroup.co.id/uploads/images/1724214177-fcg-promotion-moxa-mart-1042x429.jpg&carousel1Button=QUICK_REPLY|Mau&carousel1Button2=URL|Buy now|https://bit.ly/xxx&carousel2Body=Rare lemons for unique cocktails. Use code 12345 off all produce.&carousel2Image=https://fifgroup.co.id/uploads/images/1724297029-whatsapp-image-2024-08-22-at-102040.jpeg&carousel2Button=QUICK_REPLY|mantap sekali&carousel2Button2=URL|Buy now|https://bit.ly/xxx](https://pesanwa.net/ApiSendWhatsapp/template_request.php?uid=admin&pwd=internet123&template_title=transaksi_belanja_user&template_content=Hai+[1]+mantap+sekali+gas+[2]&carousel1Body=Rare+lemons+for+unique+cocktails.+Use+code+12345+off+all+produce.&carousel1Image=https://fifgroup.co.id/uploads/images/1724214177-fcg-promotion-moxa-mart-1042x429.jpg&carousel1Button=QUICK_REPLY|Mau&carousel1Button2=URL|Buy+now|https://bit.ly/xxx&carousel2Body=Rare+lemons+for+unique+cocktails.+Use+code+12345+off+all+produce.&carousel2Image=https://fifgroup.co.id/uploads/images/1724297029-whatsapp-image-2024-08-22-at-102040.jpeg&carousel2Button=QUICK_REPLY|mantap+sekali&carousel2Button2=URL|Buy+now|https://bit.ly/xxx)
 
 ### Success Response
-_&lt;?xml version='1.0' encoding='UTF-8'?&gt;
-&lt;PUSH&gt;
-	&lt;STATUS&gt;0&lt;/STATUS&gt;
-	&lt;TEMPLATEID&gt;TEMPLATE_TITLE&lt;/TEMPLATEID&gt;
-	&lt;MSG&gt;SUCCESS&lt;/MSG&gt;
-&lt;/PUSH&gt;_
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<PUSH>
+  <STATUS>0</STATUS>
+  <TEMPLATEID>TEMPLATE_TITLE</TEMPLATEID>
+  <MSG>SUCCESS</MSG>
+</PUSH>
+```
 
 ## Check Status Template
 
@@ -80,24 +82,30 @@ https://pesanwa.net/ApiSendWhatsapp/check_template.php
 https://pesanwa.net/ApiSendWhatsapp/check_template.php?uid=reksan&pwd=xxx&template_title=transaksi_belanja_user
 
 ### Success Response
-_&lt;?xml version='1.0' encoding='UTF-8'?&gt;
-&lt;PUSH&gt;
-	&lt;STATUS&gt;0&lt;/STATUS&gt;
-	&lt;TEMPLATEID&gt;TEMPLATE_TITLE&lt;/TEMPLATEID&gt;
-	&lt;MSG&gt;WAITING&lt;/MSG&gt;
-&lt;/PUSH&gt;_
+```xml
+<?xml version='1.0' encoding='UTF-8'?>
+<PUSH>
+  <STATUS>0</STATUS>
+  <TEMPLATEID>TEMPLATE_TITLE</TEMPLATEID>
+  <MSG>WAITING</MSG>
+</PUSH>
+```
 
-_&lt;?xml version='1.0' encoding='UTF-8'?&gt;
-&lt;PUSH&gt;
-	&lt;STATUS&gt;0&lt;/STATUS&gt;
-	&lt;TEMPLATEID&gt;TEMPLATE_TITLE&lt;/TEMPLATEID&gt;
-	&lt;TYPE&gt;MARKETING&lt;/TYPE&gt;
-	&lt;MSG&gt;APPROVED&lt;/MSG&gt;
-&lt;/PUSH&gt;_
+```xml
+<?xml version='1.0' encoding='UTF-8'?>
+<PUSH>
+  <STATUS>0</STATUS>
+  <TEMPLATEID>TEMPLATE_TITLE</TEMPLATEID>
+  <TYPE>MARKETING</TYPE>
+  <MSG>APPROVED</MSG>
+</PUSH>
+```
 
-_&lt;?xml version='1.0' encoding='UTF-8'?&gt;
-&lt;PUSH&gt;
-	&lt;STATUS&gt;0&lt;/STATUS&gt;
-	&lt;TEMPLATEID&gt;TEMPLATE_TITLE&lt;/TEMPLATEID&gt;
-	&lt;MSG&gt;REJECTED&lt;/MSG&gt;
-&lt;/PUSH&gt;_
+```xml
+<?xml version='1.0' encoding='UTF-8'?>
+<PUSH>
+  <STATUS>0</STATUS>
+  <TEMPLATEID>TEMPLATE_TITLE</TEMPLATEID>
+  <MSG>REJECTED</MSG>
+</PUSH>
+```
